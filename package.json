@@ -1,0 +1,24 @@
+{
+  "name": "veerswap-mcp-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server for multi-chain crypto address format and Memo/Destination Tag validation.",
+  "main": "index.js",
+  "bin": {
+    "veerswap-mcp-server": "./index.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "crypto",
+    "address-validator",
+    "veerswap"
+  ],
+  "author": "VeerSwap <support@veerswap.com>",
+  "license": "MIT",
+  "homepage": "https://veerswap.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veerswap-official/veerswap-mcp-server.git"
+  }
+}
